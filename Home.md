@@ -1,5 +1,16 @@
 Welcome to the excel-skills wiki!
 
+# INPUT
+$A$1 表示取A1的数据，无论如何不会变  
+$A1 固定A列，但行数可以变  
+A$1 固定第一行，列可以变  
+
+## import file to excel  
+eg, txt  
+open, txt file, delimited(什么符号来分行/列), next, choose comma/ semic/..., check data preview  
+if showing ##### mean not wide enough to show. choose all col then double click one col.
+
+
 ## Task	 :   Shortcut  
 Close a workbook :  Ctrl+W  
 Open a workbook	: Ctrl+O  
