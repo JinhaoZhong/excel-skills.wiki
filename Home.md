@@ -7,6 +7,7 @@ A$1 固定第一行，列可以变
 
 =PROPER(列行)  首字母大写  
 =UPPER/LOWER(列行)  
+ctrl click to choose multiple col  
 
 
 
@@ -117,3 +118,10 @@ similar to VLOOKUP
 ## color condiction  
 choose col, home, conditional format, new rule, choose rule type, fill color.  
 adding another rule, select manage rule, similar steps...
+
+# data visualize in Excel(chart)  
+## line/pie/col chart  
+change into table  
+ctrl click to choose multiple col, insert choose chart type  
+chart design to change chart design  
+change chart title: double click title
