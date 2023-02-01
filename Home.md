@@ -59,9 +59,19 @@ ctrl ↑: 选中列第一行
 ctrl ↓: 选中列最后一行  
 
 
-## find empty row  
-select whole datasheet, select col, data, text filters, only choose blank, ok  
-then shows the row num of empty row  
+# PivotTable  
+Select whole datasheet, insert, pivotTable  
+one the right side, drag field to row/col make change of pivotTable  
+如果要看列和列之间关系， 先拉的列包含后拉的列  
+## chart in pivorTable  
+### area charts  
+creat pivotTable, filter to choose cols, PivotTable analyze, area chart  
+In left bot coner, make pivot chart, filter, choose field, 确定后立刻显示  
+### col chart
+create pivottable, filter the field to get specific data, pivotTable analyze, pivotchart ,col chart.  
+change chart: design to change design
+
+
 
 
 # cleaning
@@ -70,6 +80,10 @@ then shows the row num of empty row
 splitting cols, 选split col, data, text to columns, delimited, next, 选delimied 符号, choose destination, finish  
 split col using function: add col name, =LEFT(A2, SEARCH(" ",A2,1))/=RIGHT(A2,SEARCH(A2,LEN(A2)-SEARCH(" ", A2,1))  
 也就是从左开始， =LEFT(列行, SEARCH("分隔标志", 列行, 1)), 右边开始=RIGHT(列行,SEARCH(列行,LEN(列行)-SEARCH("分隔标志", 列行,1)) 
+
+## find empty row  
+select whole datasheet, select col, data, text filters, only choose blank, ok  
+then shows the row num of empty row  
 
 ## find duiplicate row  
 ### 1
@@ -120,8 +134,9 @@ choose col, home, conditional format, new rule, choose rule type, fill color.
 adding another rule, select manage rule, similar steps...
 
 # data visualize in Excel(chart)  
+
 ## line/pie/col chart  
-change into table  
-ctrl click to choose multiple col, insert choose chart type  
-chart design to change chart design  
+change into table (or not, set filter to all header) 
+shift click to choose multiple col, insert choose chart type  
+double click chart, format, to change/label...the chart 
 change chart title: double click title
