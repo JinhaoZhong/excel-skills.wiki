@@ -5,6 +5,12 @@ $A$1 表示取A1的数据，无论如何不会变
 $A1 固定A列，但行数可以变  
 A$1 固定第一行，列可以变  
 
+=PROPER(列行)  首字母大写  
+=UPPER/LOWER(列行)  
+
+
+
+
 ## import file to excel  
 eg, txt  
 open, txt file, delimited(什么符号来分行/列), next, choose comma/ semic/..., check data preview  
@@ -50,3 +56,64 @@ ctrl end : 去表格右下角
 ctrl home: 去表格左上角  
 ctrl ↑: 选中列第一行  
 ctrl ↓: 选中列最后一行  
+
+
+## find empty row  
+select whole datasheet, select col, data, text filters, only choose blank, ok  
+then shows the row num of empty row  
+
+
+# cleaning
+
+合并列， 在你要合并的列后面Insert 一列，然后输入前面列同一行数据，通常会可以下拉/enter完成  
+splitting cols, 选split col, data, text to columns, delimited, next, 选delimied 符号, choose destination, finish  
+split col using function: add col name, =LEFT(A2, SEARCH(" ",A2,1))/=RIGHT(A2,SEARCH(A2,LEN(A2)-SEARCH(" ", A2,1))  
+也就是从左开始， =LEFT(列行, SEARCH("分隔标志", 列行, 1)), 右边开始=RIGHT(列行,SEARCH(列行,LEN(列行)-SEARCH("分隔标志", 列行,1)) 
+
+## find duiplicate row  
+### 1
+select col that has no duiplicate, conditional formatting, hight light cells rules, duiplicate value  
+then duiplicate value will hightlight
+### 2
+select whole datasheet, data, remove duiplicate, choose cols.
+### 3 
+search then replace
+
+## filters  
+custom filters: filters, number filters, customer filters, then choose condition c 
+
+## sort
+choose col, data, increase/decrease order  
+**需要多列一起sort**：  
+choose whole data sheet, data, custom sort, add condition
+
+## if/ifs function  
+=IF(condition, "return value", "otherwise")  
+eg: IF(A2>100,"OVER 100", "LOWER 100")  
+**NEST IF:**
+=IF(condition,"return", IF(condition,"return", IF(condition,"return")))  
+IF(A2>100,"LARGE", IF(A2>50,"MID", IF(A2>0, "LEAST")))  
+**IFS≈ if elseif** 
+=IFS(A2>100,"LARGE", A2>50,"MID", A2>0,"LEAST")  
+
+## count  
+=COUNTIF(FROM:TO,"VALUE")  
+eg: COUNTIF(A1:A8,"SB")  
+
+## SUMIF  
+=SUMIF(FROM:TO,"condition")  
+eg: SUMIF(A2:A6,">66")
+
+## VLOOKUP (vertical lookup)  
+=VLOOKUP(LOOKUP VALUE, LOOKUP RAGE, LOOKUP AT WHICH COL, FALSE)____FALSE=exact same, TRUE, approximate  
+eg: =VLOOKUP(A6, A16:P31, 6) = VLOOKUP(value in A6, FROM A16 TO P31, LOOKUP IN THE 6 COL)  
+VLOOKUP, 找表格A6的值，在A16到P31这个区域内找，然后找A6值对应行，从A6数起（A6的位置为第一列）第六列的数据  
+if lookup value in same col/row, use $ in function
+
+## HLOOKUP (horizontal lookup)  
+similar to VLOOKUP  
+
+
+## color condiction  
+choose col, home, conditional format, new rule, choose rule type, fill color.  
+adding another rule, select manage rule, similar steps...
