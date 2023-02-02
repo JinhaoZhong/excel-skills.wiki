@@ -139,4 +139,32 @@ adding another rule, select manage rule, similar steps...
 change into table (or not, set filter to all header) 
 shift click to choose multiple col, insert choose chart type  
 double click chart, format, to change/label...the chart 
-change chart title: double click title
+change chart title: double click title  
+
+## tree chart  
+compare values across hierachy lvs, show as rectangles
+choose cols, insert, tree chart, 左上角 add chart element(labels)  
+
+## scatter charts  
+compare two sets of num data, show relationships, commonly use to compare statistical/scientific/engineering data  
+select cols, insert, scatter, 左上角 add chart element(labels)  
+
+## histograms  
+show distribution of data, bar chart compare data, histograms display data distribution  
+choose cols, insert, histogram, 左上角 add chart element(labels)  
+双击图, format axis, axis options, 修改坐标轴数据  
+
+## filled map charts  
+把数据显示到地图上（eg:哪个国家/省买车最多） 
+selects cols, insert, charts, maps, filled map
+
+## sparkline  
+show data trent, max/min  
+select cols, inserts, sparklines, lines, location range(where to show to sparkline) click cell or type($H$2)  
+find min/max  
+choose whole datasheet, sparkline, min/max point will shows in sparkline  
+
+## dashboard  
+offer insights into data, alert trends and patterns, dynamically update data, shows centralized consolidated view of business data  
+clean data, error-free, no blank row/cols, format as table, create pivot tables, create several visualization to dashboard  
+keep chart in dashboard in same style, just key info
